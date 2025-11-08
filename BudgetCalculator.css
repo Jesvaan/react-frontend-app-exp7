@@ -1,0 +1,109 @@
+body {
+  background: linear-gradient(115deg, #e0c3fc 0%, #8ec5fc 100%);
+}
+
+.budget-container {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgb(44 62 80 / 12%);
+  max-width: 400px;
+  margin: 56px auto;
+  padding: 36px 30px 28px;
+  font-family: 'Segoe UI', 'Poppins', sans-serif;
+  transition: box-shadow 0.2s;
+  animation: slideDown 0.7s ease;
+}
+
+@keyframes slideDown {
+  0% { transform: translateY(-40px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.app-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #255ec6;
+  font-weight: 700;
+  font-size: 1.45em;
+  letter-spacing: 2px;
+}
+
+.icon-wallet {
+  font-size: 1.2em;
+  margin-right: 8px;
+  position: relative;
+  top: 2px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 14px;
+  color: #414866;
+  font-weight: 500;
+}
+
+.form-group input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 1em;
+  background: #f4f6fa;
+  transition: box-shadow 0.2s;
+}
+
+.form-group input[type="number"]:focus {
+  outline: none;
+  box-shadow: 0 0 4px #4c82fb;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #3e97fa 0%, #255ec6 100%);
+  color: white;
+  font-size: 1.13em;
+  margin-top: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgb(44 62 80 / 10%);
+  transition: background 0.2s;
+}
+
+.primary-btn:hover {
+  background: linear-gradient(90deg, #255ec6 0%, #3e97fa 100%);
+}
+
+.result {
+  text-align: center;
+  margin-top: 28px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f7fafc;
+  font-size: 1.16em;
+  box-shadow: 0 4px 14px rgb(44 62 80 / 7%);
+  transition: background 0.2s;
+}
+
+.result.animated {
+  animation: fadeIn 0.7s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.success {
+  color: #15b36b;
+  font-weight: 700;
+}
+
+.warning {
+  color: #ed2338;
+  font-weight: 700;
+}
